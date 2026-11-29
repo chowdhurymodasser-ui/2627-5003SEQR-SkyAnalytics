@@ -1,0 +1,13 @@
+
+# macOS files
+.DS_Store
+
+# Java build output
+/target/
+/bin/
+*.class
+
+.DS_Store
+/target/
+/bin/
+*.class

@@ -1,0 +1,17 @@
+SkyAnalytics Benchmark Information
+Total records: 83169
+Java version: 25.0.5
+Operating system: Windows 11
+Available processors: 8
+Warm-up iterations: 5
+Measured iterations: 20
+Search year: 1982
+Period: 1982 - 1992
+Category: 3
+Flight phase: LANDING
+Aircraft make: CESSNA
+Aircraft model: 
+Weather condition: VMC
+CSV loading time: 661.414600 ms
+Basic initialization: 1.567500 ms
+Optimized initialization: 100.758100 ms
